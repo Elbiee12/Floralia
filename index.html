@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Floralia Archive</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <audio id="rainSound" loop>
+    <source src="assets/rain.mp3" type="audio/mpeg">
+  </audio>
+
+  <audio id="bgMusic" loop>
+    <source src="assets/ghibli.mp3" type="audio/mpeg">
+  </audio>
+
+  <button id="soundBtn" class="sound-btn">
+    ☔ Aktifkan Sound
+  </button>
+
+  <div class="rain"></div>
+  <div class="cursor-glow"></div>
+
+  <header class="hero" id="home">
+    <nav class="navbar">
+      <a href="#home">Home</a>
+      <a href="#news">News</a>
+      <a href="#archive">Flowers</a>
+      <a href="#meaning">Meaning</a>
+      <a href="#journal">Journal</a>
+    </nav>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content reveal">
+      <p class="eyebrow">Botanical Fantasy Blog</p>
+      <h1>FLORALIA<br>ARCHIVE</h1>
+      <p class="subtitle">
+        Catatan tentang bunga, taman, hujan, dan cerita kecil yang tumbuh di antaranya.
+      </p>
+      <a href="#news" class="main-button">Mulai Membaca</a>
+    </div>
+
+    <div class="vine vine-left"></div>
+    <div class="vine vine-right"></div>
+  </header>
+
+  <main>
+
+    <section class="paper-section news-bg" id="news">
+      <div class="section-heading reveal">
+        <span>01</span>
+        <h2>NEWS</h2>
+        <p>Informasi terbaru tentang bunga dan taman.</p>
+      </div>
+
+      <div class="news-list reveal">
+        <article>
+          <time>April 2026</time>
+          <h3>Taman kecil semakin populer</h3>
+          <p>
+            Banyak orang mulai membuat mini garden di rumah menggunakan lavender,
+            mawar mini, melati, dan tanaman berbunga yang mudah dirawat.
+          </p>
+        </article>
+
+        <article>
+          <time>April 2026</time>
+          <h3>Bunga sebagai dekorasi aesthetic</h3>
+          <p>
+            Bunga segar dan bunga kering banyak dipakai untuk menciptakan suasana
+            kamar yang tenang, hangat, dan personal.
+          </p>
+        </article>
+
+        <article>
+          <time>April 2026</time>
+          <h3>Makna bunga kembali diminati</h3>
+          <p>
+            Banyak orang memilih bunga bukan hanya dari warna, tetapi juga dari
+            simbol dan pesan emosionalnya.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="dark-section archive-bg" id="archive">
+      <div class="section-heading light reveal">
+        <span>02</span>
+        <h2>FLOWER ARCHIVE</h2>
+        <p>Koleksi bunga populer, karakter, dan maknanya.</p>
+      </div>
+
+      <div class="flower-grid">
+
+        <article class="flower-card reveal">
+          <div class="image-box">
+            <img src="assets/mawar.jpg" alt="Bunga mawar">
+          </div>
+          <span class="number">01</span>
+          <h3>Mawar</h3>
+          <p>
+            Mawar melambangkan cinta, keberanian, dan keindahan klasik.
+            Mawar merah identik dengan cinta mendalam, sedangkan putih memberi
+            kesan tulus dan lembut.
+          </p>
+        </article>
+
+        <article class="flower-card reveal">
+          <div class="image-box">
+            <img src="assets/lily.jpg" alt="Bunga lily">
+          </div>
+          <span class="number">02</span>
+          <h3>Lily</h3>
+          <p>
+            Lily dikenal anggun, tenang, dan bersih. Bunga ini sering dikaitkan
+            dengan ketulusan, kemurnian, serta perasaan yang halus.
+          </p>
+        </article>
+
+        <article class="flower-card reveal">
+          <div class="image-box">
+            <img src="assets/anggrek.jpg" alt="Bunga anggrek">
+          </div>
+          <span class="number">03</span>
+          <h3>Anggrek</h3>
+          <p>
+            Anggrek memberi kesan eksotis dan elegan. Bentuknya yang unik membuat
+            bunga ini terlihat mewah, kuat, dan misterius.
+          </p>
+        </article>
+
+        <article class="flower-card reveal">
+          <div class="image-box">
+            <img src="assets/sakura.png" alt="Bunga sakura">
+          </div>
+          <span class="number">04</span>
+          <h3>Sakura</h3>
+          <p>
+            Sakura melambangkan keindahan yang singkat. Ia sering menjadi simbol
+            kehidupan, kenangan, dan momen yang tidak bisa diulang.
+          </p>
+        </article>
+
+        <article class="flower-card reveal">
+          <div class="image-box">
+            <img src="assets/lavender.jpg" alt="Bunga lavender">
+          </div>
+          <span class="number">05</span>
+          <h3>Lavender</h3>
+          <p>
+            Lavender terkenal karena aromanya yang menenangkan. Bunga ini sering
+            dikaitkan dengan kedamaian, kenyamanan, dan suasana tidur yang lembut.
+          </p>
+        </article>
+
+        <article class="flower-card reveal">
+          <div class="image-box">
+            <img src="assets/sun.jpg" alt="Bunga matahari">
+          </div>
+          <span class="number">06</span>
+          <h3>Sunflower</h3>
+          <p>
+            Bunga matahari melambangkan harapan, kebahagiaan, dan energi positif.
+            Bentuknya yang menghadap cahaya memberi kesan optimis.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="paper-section meaning-bg" id="meaning">
+      <div class="section-heading reveal">
+        <span>03</span>
+        <h2>FLOWER MEANING</h2>
+        <p>Setiap bunga menyimpan pesan berbeda.</p>
+      </div>
+
+      <div class="meaning-layout reveal">
+        <div>
+          <h3>Bahasa bunga</h3>
+          <p>
+            Dalam banyak budaya, bunga digunakan untuk menyampaikan perasaan tanpa kata.
+            Warna, jenis, dan cara memberi bunga dapat membawa arti yang berbeda.
+          </p>
+
+          <p>
+            Mawar merah dapat menyampaikan cinta, lily putih membawa kesan tulus,
+            lavender memberi rasa tenang, dan bunga matahari memberi energi cerah.
+          </p>
+        </div>
+
+        <div class="quote-box">
+          “Bunga adalah cara alam berbicara pelan.”
+        </div>
+      </div>
+    </section>
+
+    <section class="journal-section journal-bg" id="journal">
+      <div class="section-heading light reveal">
+        <span>04</span>
+        <h2>JOURNAL</h2>
+        <p>Catatan kecil tentang bunga, taman, dan suasana hujan.</p>
+      </div>
+
+      <div class="journal-list reveal">
+        <article>
+          <h3>Bunga untuk kamar</h3>
+          <p>
+            Lavender, baby breath, dan lily putih cocok untuk menciptakan suasana
+            kamar yang tenang dan tidak terlalu ramai.
+          </p>
+        </article>
+
+        <article>
+          <h3>Bunga untuk hadiah</h3>
+          <p>
+            Mawar merah cocok untuk kesan romantis, sedangkan bunga matahari cocok
+            untuk sahabat karena terasa hangat dan cerah.
+          </p>
+        </article>
+
+        <article>
+          <h3>Merawat bunga potong</h3>
+          <p>
+            Ganti air setiap hari, potong sedikit ujung batang, dan jauhkan bunga
+            dari panas langsung agar tetap segar lebih lama.
+          </p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <h2>Floralia Archive</h2>
+    <p>Blog bunga, taman, hujan, dan cerita kecil.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
